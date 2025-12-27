@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["resources/js/*"],
+      "@/components/*": ["resources/js/components/*"],
+      "@/lib/*": ["resources/js/lib/*"]
+    }
+  },
+  "include": ["resources/js/**/*"]
+}
